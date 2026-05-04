@@ -1,0 +1,47 @@
+.status-filter {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  padding: 8px 0;
+}
+
+.status-filter__btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  background: #f8f9fa;
+  cursor: pointer;
+  font-size: 0.875rem;
+  color: #555;
+  transition: all 0.2s;
+}
+
+.status-filter__btn:hover {
+  background: #e9ecef;
+  border-color: #adb5bd;
+}
+
+.status-filter__btn--active {
+  background: #0078d4;
+  color: #fff;
+  border-color: #0078d4;
+}
+
+.status-filter__btn--active:hover {
+  background: #106ebe;
+}
+
+.status-filter__count {
+  background: rgba(0, 0, 0, 0.1);
+  padding: 1px 7px;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.status-filter__btn--active .status-filter__count {
+  background: rgba(255, 255, 255, 0.25);
+}

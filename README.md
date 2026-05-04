@@ -6,7 +6,7 @@ A lightweight React-based task management dashboard that helps teams track, orga
 
 - **Task List** – View all tasks with status indicators (To Do, In Progress, Done)
 - **Task Card** – Rich task cards showing title, description, assignee, and priority
-- **Status Filter** – Filter tasks by their current status
+- **Status Filter** – Filter tasks by their current status with task counts per category
 - **Priority Badges** – Visual priority indicators (High, Medium, Low)
 
 ## Tech Stack
